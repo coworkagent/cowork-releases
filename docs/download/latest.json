@@ -1,26 +1,26 @@
 {
-  "version": "0.27.1",
-  "published": "2026-12-01T14:50:58Z",
+  "version": "0.28.0",
+  "published": "2026-12-08T17:14:28Z",
   "assets": [
     {
-      "name": "cowork-0.27.1-mac-arm64.dmg",
-      "size": 343798671,
-      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.27.1/cowork-0.27.1-mac-arm64.dmg"
+      "name": "cowork-0.28.0-mac-arm64.dmg",
+      "size": 343892621,
+      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.28.0/cowork-0.28.0-mac-arm64.dmg"
     },
     {
-      "name": "cowork-0.27.1-mac-x64.dmg",
-      "size": 354860076,
-      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.27.1/cowork-0.27.1-mac-x64.dmg"
+      "name": "cowork-0.28.0-mac-x64.dmg",
+      "size": 354870708,
+      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.28.0/cowork-0.28.0-mac-x64.dmg"
     },
     {
-      "name": "cowork-0.27.1-win-arm64-setup.exe",
-      "size": 265830367,
-      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.27.1/cowork-0.27.1-win-arm64-setup.exe"
+      "name": "cowork-0.28.0-win-arm64-setup.exe",
+      "size": 266141994,
+      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.28.0/cowork-0.28.0-win-arm64-setup.exe"
     },
     {
-      "name": "cowork-0.27.1-win-x64-setup.exe",
-      "size": 278344767,
-      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.27.1/cowork-0.27.1-win-x64-setup.exe"
+      "name": "cowork-0.28.0-win-x64-setup.exe",
+      "size": 278465553,
+      "url": "https://github.com/coworkagent/cowork-releases/releases/download/v0.28.0/cowork-0.28.0-win-x64-setup.exe"
     }
   ]
 }
